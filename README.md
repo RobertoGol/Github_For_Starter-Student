@@ -236,6 +236,10 @@ If someone need help send me help request: | [![OpenVK](https://ovk.to/id25282)]
 
 
 
-&nbsp; &nbsp;[![Connect_Computers](https://raw.githubusercontent.com/RobertoGol/Things/main/14_2_716.png)](https://github.com/RobertoGol/Github_For_Starter-Student/blob/main/Connect.md)
-&nbsp; &nbsp;[![bitchat](https://raw.githubusercontent.com/RobertoGol/Things/main/1_31_12.png)](https://github.com/RobertoGol/bitchat_Copy_for_RJ/tree/main)
-&nbsp; &nbsp;[![zapret_skipt](https://raw.githubusercontent.com/RobertoGol/Things/main/11_23_72.png)](https://github.com/RobertoGol/Github_For_Starter-Student/blob/main/Auto.md)
+<div align="center">
+
+[![Connect_Computers](https://raw.githubusercontent.com/RobertoGol/Things/main/14_2_716.png)](https://github.com/RobertoGol/Github_For_Starter-Student/blob/main/Connect.md)
+[![bitchat](https://raw.githubusercontent.com/RobertoGol/Things/main/1_31_12.png)](https://github.com/RobertoGol/bitchat_Copy_for_RJ/tree/main)
+[![zapret_skipt](https://raw.githubusercontent.com/RobertoGol/Things/main/11_23_72.png)](https://github.com/RobertoGol/Github_For_Starter-Student/blob/main/Auto.md)
+
+</div>

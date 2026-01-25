@@ -1,9 +1,18 @@
 > [!CAUTION]
->AUTO_DOMRU_USB_2025.ps1
->расширение файла обязательно к изменению
-> далее содержание файла [код автоматический]
->для сохранения фала : " zapret-win-bundle-master\zapret-winws\AUTO_DOMRU_USB_2025.ps1 " 
-> код пока не зависит от версии
+> ### Важное уведомление: AUTO_DOMRU_USB_2025.ps1
+> **Расширение файла обязательно к изменению!**
+> 
+> Содержание файла генерируется автоматически. Для корректной работы сохраните его по пути:
+> `zapret-win-bundle-master\zapret-winws\AUTO_DOMRU_USB_2025.ps1`
+> 
+> *Примечание: код на данный момент не зависит от версии.*
+
+<div align="center">
+
+[[zapret_skipt]](https://github.com/RobertoGol/zapret_skript_auto)
+
+</div>
+
 
   ```
 # 1. Авто-права администратора
@@ -55,15 +64,22 @@ Write-Host ">>> DNS сброшен, всё выключено." -ForegroundColor
 Start-Sleep -Seconds 2
 
 ```
+<br>
 
-['zapret_skipt'](https://github.com/RobertoGol/zapret_skript_auto);
-<br>
-<br>
-[`Back`](https://github.com/RobertoGol/Github_For_Starter-Student/blob/main/README.md);['bitchat'](https://github.com/RobertoGol/bitchat_Copy_for_RJ/tree/main);['Connect_need_folder_on_pc_,_rasbery_or_esp32_with_sdcard_64Gb_for_webserf'](https://github.com/RobertoGol/Github_For_Starter-Student/blob/main/Connect.md);
+['Connect_need_folder_on_pc_,_rasbery_or_esp32_with_sdcard_64Gb_for_webserf'](https://github.com/RobertoGol/Github_For_Starter-Student/blob/main/Connect.md)
+
 <p align="center">
   <img width=90% src="https://github.com/RobertoGol/Dedsec_Discord_Theme/blob/main/Picture/landscape-hill-sky-clouds-morning-mist-844455-wallhere.com.jpg" alt="banner" />
 </p>
 
->[` Back `](https://github.com/RobertoGol/Github_For_Starter-Student/blob/main/README.md);
->[' bitchat '](https://github.com/RobertoGol/bitchat_Copy_for_RJ/tree/main);
->['Connect_Computers'](https://github.com/RobertoGol/Github_For_Starter-Student/blob/main/Connect.md);
+<br>
+<br>
+
+> Это кнопки перемещения для удобства
+<div align="center">
+
+[![' Back '](https://github.com/RobertoGol/Things/blob/main/13_4_76.png)](https://github.com/RobertoGol/Github_For_Starter-Student/blob/main/README.md)
+[![' bitchat '](https://raw.githubusercontent.com/RobertoGol/Things/main/1_31_12.png)](https://github.com/RobertoGol/bitchat_Copy_for_RJ/tree/main)
+[![' Connect_Computers '](https://raw.githubusercontent.com/RobertoGol/Things/main/14_2_716.png)](https://github.com/RobertoGol/Github_For_Starter-Student/blob/main/Connect.md)
+
+</div>

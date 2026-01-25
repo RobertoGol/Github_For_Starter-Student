@@ -1,10 +1,18 @@
 > [!CAUTION]
->AUTO_DOMRU_USB_2025.ps1
->расширение файла обязательно к изменению
-> далее содержание файла [код автоматический]
->для сохранения фала : " zapret-win-bundle-master\zapret-winws\AUTO_DOMRU_USB_2025.ps1 " 
-> код пока не зависит от версии
->['zapret_skipt'](https://github.com/RobertoGol/zapret_skript_auto);
+> ### Важное уведомление: AUTO_DOMRU_USB_2025.ps1
+> **Расширение файла обязательно к изменению!**
+> 
+> Содержание файла генерируется автоматически. Для корректной работы сохраните его по пути:
+> `zapret-win-bundle-master\zapret-winws\AUTO_DOMRU_USB_2025.ps1`
+> 
+> *Примечание: код на данный момент не зависит от версии.*
+
+<div align="center">
+
+[![zapret_skipt](https://raw.githubusercontent.com)](https://github.com/RobertoGol/zapret_skript_auto)
+
+</div>
+
 
   ```
 # 1. Авто-права администратора

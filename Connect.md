@@ -45,6 +45,12 @@ Use code with caution.
     🤖 Исполнение: При следующем включении ПК ярлык автоматически запустит скрипт в видимом окне (без префикса «Администратор:»), найдет второй ПК по кабелю и подключит общий диск, ожидая нажатия Enter.
 
 
->[` Back `](https://github.com/RobertoGol/Github_For_Starter-Student/blob/main/README.md);
->[' bitchat '](https://github.com/RobertoGol/bitchat_Copy_for_RJ/tree/main);
->['zapret_skipt'](https://github.com/RobertoGol/Github_For_Starter-Student/blob/main/Auto.md);
+
+
+<div align="center">
+
+[![' Back '](https://raw.githubusercontent.com/RobertoGol/Things/main/14_2_716.png)](https://github.com/RobertoGol/Github_For_Starter-Student/blob/main/README.md)
+[![' bitchat '](https://raw.githubusercontent.com/RobertoGol/Things/main/1_31_12.png)](https://github.com/RobertoGol/bitchat_Copy_for_RJ/tree/main)
+[![' zapret_skipt '](https://raw.githubusercontent.com/RobertoGol/Things/main/11_23_72.png)](https://github.com/RobertoGol/Github_For_Starter-Student/blob/main/Auto.md)
+
+</div>

@@ -66,4 +66,12 @@ Start-Sleep -Seconds 2
 
 >[` Back `](https://github.com/RobertoGol/Github_For_Starter-Student/blob/main/README.md);
 >[' bitchat '](https://github.com/RobertoGol/bitchat_Copy_for_RJ/tree/main);
->['Connect_Computers'](https://github.com/RobertoGol/Github_For_Starter-Student/blob/main/Connect.md);
+>['Connect_Computers']();
+
+<div align="center">
+
+[![' Back '](https://github.com/RobertoGol/Things/blob/main/13_4_76.png)](https://github.com/RobertoGol/Github_For_Starter-Student/blob/main/README.md)
+[![' bitchat '](https://raw.githubusercontent.com/RobertoGol/Things/main/1_31_12.png)](https://github.com/RobertoGol/bitchat_Copy_for_RJ/tree/main)
+[![' Connect_Computers '](https://raw.githubusercontent.com/RobertoGol/Things/main/14_2_716.png)](https://github.com/RobertoGol/Github_For_Starter-Student/blob/main/Connect.md)
+
+</div>

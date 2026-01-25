@@ -1,9 +1,14 @@
 > [!CAUTION]
 >AUTO_DOMRU_USB_2025.ps1
+<br>
 >расширение файла обязательно к изменению
+<br>
 > далее содержание файла [код автоматический]
+<br>
 >для сохранения фала : " zapret-win-bundle-master\zapret-winws\AUTO_DOMRU_USB_2025.ps1 " 
+<br>
 > код пока не зависит от версии
+<br>
 >['zapret_skipt'](https://github.com/RobertoGol/zapret_skript_auto);
 
   ```

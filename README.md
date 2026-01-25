@@ -235,4 +235,6 @@ If someone need help send me help request: | [![OpenVK](https://ovk.to/id25282)]
                                       **(^///^)**
 
 
-
+>['Connect_Computers'](https://github.com/RobertoGol/Github_For_Starter-Student/blob/main/Connect.md);
+>[' bitchat '](https://github.com/RobertoGol/bitchat_Copy_for_RJ/tree/main);
+>['zapret_skipt'](https://github.com/RobertoGol/Github_For_Starter-Student/blob/main/Auto.md);

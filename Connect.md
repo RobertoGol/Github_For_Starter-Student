@@ -1,5 +1,6 @@
 # README: Настройка прямого LAN-соединения между ПК на Windows 10 и Windows 11
 Это руководство описывает процесс настройки прямого высокоскоростного сетевого соединения между двумя компьютерами с использованием стандартного Ethernet-кабеля (Cat 5e или выше), а также автоматизации подключения общих дисков с помощью PowerShell.
+
 🧑 1. Предварительные требования (Ручная подготовка)
 Убедитесь, что оба компьютера соответствуют следующим условиям:
 
@@ -45,7 +46,5 @@ Use code with caution.
 
 
 >[` Back `](https://github.com/RobertoGol/Github_For_Starter-Student/blob/main/README.md);
-
 >[' bitchat '](https://github.com/RobertoGol/bitchat_Copy_for_RJ/tree/main);
-
 >['zapret_skipt'](https://github.com/RobertoGol/Github_For_Starter-Student/blob/main/Auto.md);

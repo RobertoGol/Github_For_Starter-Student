@@ -64,12 +64,9 @@ Write-Host ">>> DNS сброшен, всё выключено." -ForegroundColor
 Start-Sleep -Seconds 2
 
 ```
-
-
-<br>
 <br>
 
-['Connect_need_folder_on_pc_,_rasbery_or_esp32_with_sdcard_64Gb_for_webserf'](https://github.com/RobertoGol/Github_For_Starter-Student/blob/main/Connect.md);
+['Connect_need_folder_on_pc_,_rasbery_or_esp32_with_sdcard_64Gb_for_webserf'](https://github.com/RobertoGol/Github_For_Starter-Student/blob/main/Connect.md)
 
 <p align="center">
   <img width=90% src="https://github.com/RobertoGol/Dedsec_Discord_Theme/blob/main/Picture/landscape-hill-sky-clouds-morning-mist-844455-wallhere.com.jpg" alt="banner" />

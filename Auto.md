@@ -9,7 +9,7 @@
 
 <div align="center">
 
-[![zapret_skipt]](https://github.com/RobertoGol/zapret_skript_auto)
+[[zapret_skipt]](https://github.com/RobertoGol/zapret_skript_auto)
 
 </div>
 

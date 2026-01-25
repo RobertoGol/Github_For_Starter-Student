@@ -64,10 +64,10 @@ Start-Sleep -Seconds 2
   <img width=90% src="https://github.com/RobertoGol/Dedsec_Discord_Theme/blob/main/Picture/landscape-hill-sky-clouds-morning-mist-844455-wallhere.com.jpg" alt="banner" />
 </p>
 
->[` Back `](https://github.com/RobertoGol/Github_For_Starter-Student/blob/main/README.md);
->[' bitchat '](https://github.com/RobertoGol/bitchat_Copy_for_RJ/tree/main);
->['Connect_Computers']();
+<br>
+<br>
 
+> Это кнопки перемещения для удобства
 <div align="center">
 
 [![' Back '](https://github.com/RobertoGol/Things/blob/main/13_4_76.png)](https://github.com/RobertoGol/Github_For_Starter-Student/blob/main/README.md)

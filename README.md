@@ -234,8 +234,9 @@ If someone need help send me help request: | [![OpenVK](https://ovk.to/id25282)]
 <br>
                                       **(^///^)**
 
-
-
+<br>
+<br>
+> Это кнопки перемещения для удобства
 <div align="center">
 
 [![Connect_Computers](https://raw.githubusercontent.com/RobertoGol/Things/main/14_2_716.png)](https://github.com/RobertoGol/Github_For_Starter-Student/blob/main/Connect.md)

@@ -6,8 +6,11 @@
 > `zapret-win-bundle-master\zapret-winws\AUTO_DOMRU_USB_2025.ps1`
 > 
 > *Примечание: код на данный момент не зависит от версии.*
+
 <div align="center">
+
 [![zapret_skipt]](https://github.com/RobertoGol/zapret_skript_auto)
+
 </div>
 
 

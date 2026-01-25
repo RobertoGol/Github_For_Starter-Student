@@ -243,4 +243,4 @@ If someone need help send me help request: | [![OpenVK](https://ovk.to/id25282)]
 
 [![bitchat](https://img.shields.io)](https://github.com/RobertoGol/bitchat_Copy_for_RJ/tree/main)
 
-[![zapret_skipt](https://img.shields.io)](https://github.com/RobertoGol/Github_For_Starter-Student/blob/main/Auto.md)
+[![zapret_skipt](https://img.shields.io/twitter/follow/lesnitsky_dev.svg?label=Follow%20me&style=social)](https://github.com/RobertoGol/Github_For_Starter-Student/blob/main/Auto.md)

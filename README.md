@@ -241,6 +241,4 @@ If someone need help send me help request: | [![OpenVK](https://ovk.to/id25282)]
 [![bitchat](https://raw.githubusercontent.com/RobertoGol/Things/main/1_31_12.png)](https://github.com/RobertoGol/bitchat_Copy_for_RJ/tree/main)
 [![zapret_skipt](https://raw.githubusercontent.com/RobertoGol/Things/main/11_23_72.png)](https://github.com/RobertoGol/Github_For_Starter-Student/blob/main/Auto.md)
 
-[![Connect_Computers](https://wsrv.nl)](https://github.com/RobertoGol/Github_For_Starter-Student/blob/main/Connect.md)
-[![bitchat](https://wsrv.nl)](https://github.com/RobertoGol/bitchat_Copy_for_RJ/tree/main)
-[![zapret_skipt](https://wsrv.nl)](https://github.com/RobertoGol/Github_For_Starter-Student/blob/main/Auto.md)
+

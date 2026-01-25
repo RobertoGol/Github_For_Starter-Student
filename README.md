@@ -56,6 +56,8 @@
         ```
     - Если всё установлено правильно, вы увидите установленную версию Git.
 
+<br>
+
 ### Простая инструкция по клонированию репозитория через Git в командной строке (CMD): ###
 #### Для начала работы с репозиторием мы в репозитории создали заранее Reedme.md и клонируем на свое устройство ####
 
@@ -82,6 +84,7 @@
   ```
 [x] Готово!
 
+<br>
 
 > [!TIP]
 > **Дополнительные советы**
@@ -91,7 +94,7 @@
 >         git clone https://github.com/имя_пользователя/имя_репозитория.git новая_папка
 >   ```
 
-
+<br>
 
 ### Инструкция по загрузке файлов в репозиторий на GitHub: ###
 <br>
@@ -124,6 +127,8 @@
       git push origin main
   ```
 
+<br>
+
 > [!TIP]
 > **Для оптимизации данного действа:**
 >   [x] Перейдите в папку вашего репозитория
@@ -150,6 +155,8 @@
 >  ```
 >      git status 
 >  ```
+
+<br>
 
 >[!CAUTION]
 >
@@ -228,4 +235,6 @@ If someone need help send me help request: | [![OpenVK](https://ovk.to/id25282)]
                                       **(^///^)**
 
 
-
+>['Connect_Computers'](https://github.com/RobertoGol/Github_For_Starter-Student/blob/main/Connect.md);
+>[' bitchat '](https://github.com/RobertoGol/bitchat_Copy_for_RJ/tree/main);
+>['zapret_skipt'](https://github.com/RobertoGol/Github_For_Starter-Student/blob/main/Auto.md);
